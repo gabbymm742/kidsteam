@@ -2,7 +2,7 @@
 
 1. Greg Walsh, PhD
 2. Brittney Spinner  
-3.     
+3.  Gabriell Mebane-McLeod    
 4.       
 5.  Gabriella Colarusso     
 6. Kamilah Shaheed ‼️       
